@@ -1,0 +1,18 @@
+{
+  "pool": {
+    "dataSize": 1000,
+    "dataUsed": 830,
+    "metadataSize": 100,
+    "metadataUsed": 85,
+    "extendableData": 200,
+    "extendableMetadata": 50,
+    "thresholds": { "data": 80, "metadata": 80 }
+  },
+  "volumes": [
+    { "name": "origin-a", "type": "origin", "used": 400, "writeRate": 20 },
+    { "name": "snap-a1", "type": "snapshot", "origin": "origin-a", "used": 150, "writeRate": 10, "removable": true, "createdAt": 1 },
+    { "name": "snap-a2", "type": "snapshot", "origin": "snap-a1", "used": 120, "writeRate": 5, "createdAt": 2 },
+    { "name": "origin-b", "type": "origin", "used": 160, "writeRate": 8 }
+  ],
+  "maxRounds": 8
+}
